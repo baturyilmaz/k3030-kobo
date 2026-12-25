@@ -1,0 +1,223 @@
+@font-face {
+  font-family: 'Fraunces';
+  src: url('./assets/fonts/Fraunces-SoftBlack.ttf');
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('./assets/fonts/Nunito-ExtraBold.ttf');
+}
+
+.screen {
+  position: relative;
+  width: 800px;
+  height: 480px;
+  overflow: hidden;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Nunito';
+}
+
+.scene {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 800px;
+  height: 480px;
+}
+
+.title {
+  position: absolute;
+  left: 34px;
+  top: 11px;
+  font-family: 'Fraunces';
+  font-size: 48px;
+  --gea-font-charset: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-.!?';
+}
+
+.note {
+  position: absolute;
+  left: 36px;
+  top: 67px;
+  font-size: 30px;
+}
+
+.corner {
+  position: absolute;
+  right: 34px;
+  top: 23px;
+  font-size: 30px;
+}
+
+.hint {
+  position: absolute;
+  right: 32px;
+  top: 399px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 32px;
+  line-height: 36px;
+}
+
+.port {
+  position: absolute;
+  left: 0;
+  top: 18px;
+}
+
+.world {
+  position: absolute;
+  left: 494px;
+  top: 20px;
+}
+
+.choice {
+  position: absolute;
+  left: 32px;
+  top: 198px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  font-family: 'Fraunces';
+}
+
+.choice-minutes {
+  font-size: 122px;
+  --gea-font-charset: '0123456789';
+}
+
+.choice-unit {
+  margin-bottom: 21px;
+  margin-left: 10px;
+  font-size: 40px;
+}
+
+.destination {
+  position: absolute;
+  left: 36px;
+  top: 332px;
+  font-family: 'Fraunces';
+  font-size: 34px;
+  --gea-font-charset: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+}
+
+.dial {
+  position: absolute;
+  left: 316px;
+  top: 212px;
+}
+
+.dial-0 {
+  top: 218px;
+}
+
+.dial-3 {
+  top: 218px;
+}
+
+.stamp-row {
+  position: absolute;
+  left: 28px;
+  top: 402px;
+  width: 440px;
+  height: 64px;
+}
+
+.stamps {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 440px;
+  height: 64px;
+}
+
+.stamp {
+  position: absolute;
+  top: 0;
+}
+
+.stamp-note {
+  position: absolute;
+  left: 8px;
+  top: 13px;
+  font-size: 30px;
+}
+
+.sky {
+  position: absolute;
+  left: 0;
+  top: 51px;
+}
+
+.goal {
+  position: absolute;
+  left: 673px;
+  top: 129px;
+}
+
+.goal-3 {
+  left: 688px;
+  top: 123px;
+}
+
+.star {
+  position: absolute;
+  top: 365px;
+}
+
+.star-passed {
+  top: 362px;
+}
+
+.shooting-star {
+  position: absolute;
+}
+
+.steam {
+  position: absolute;
+  top: 215px;
+}
+
+.ship {
+  position: absolute;
+  top: 110px;
+}
+
+.minutes-left {
+  position: absolute;
+  left: 0;
+  width: 144px;
+  text-align: right;
+  top: 377px;
+  font-family: 'Fraunces';
+  font-size: 92px;
+  --gea-font-charset: '0123456789';
+}
+
+.under-way {
+  position: absolute;
+  left: 158px;
+  top: 428px;
+  font-family: 'Fraunces';
+  font-size: 38px;
+  --gea-font-charset: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+}
+
+.landed {
+  position: absolute;
+  left: 0;
+  top: 119px;
+}
+
+.arrival {
+  position: absolute;
+  left: 34px;
+  top: 126px;
+}
+
+.back {
+  position: absolute;
+  left: 0;
+  top: 125px;
+}

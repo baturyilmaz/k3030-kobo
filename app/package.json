@@ -1,0 +1,30 @@
+{
+  "name": "k3030",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "gea dev",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@geastack/core": "0.1.98",
+    "@geastack/linux": "0.1.13"
+  },
+  "devDependencies": {
+    "@geastack/cli": "0.1.150",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  },
+  "gea": {
+    "id": "k3030",
+    "name": "K3030",
+    "entry": "index.tsx",
+    "cssDevicePixelRatio": 1,
+    "targets": {
+      "raspberry-pi-os": true,
+      "web": true
+    }
+  }
+}

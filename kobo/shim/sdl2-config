@@ -1,0 +1,9 @@
+#!/bin/sh
+# Stands in for SDL2's own sdl2-config, so the raspberry-pi-os target links the Kobo shim.
+#
+# @geastack/linux 0.1.13 still has a case label for EventType::SettingsToggle, which @geastack/core has
+# removed. Renaming it to Async, another event the target ignores, lets the target compile unchanged.
+case "$1" in
+  --cflags) echo "-I/opt/sdl2/usr/include -I/opt/sdl2/usr/include/arm-linux-gnueabihf -DSettingsToggle=Async" ;;
+  --libs) echo "/gea/shim/epaper_hook.o -L/gea/shim -lSDL2" ;;
+esac

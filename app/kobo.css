@@ -1,0 +1,29 @@
+.kobo {
+  position: relative;
+  width: 800px;
+  height: 593px;
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.band {
+  position: absolute;
+  left: 20px;
+  top: 500px;
+}
+
+.moon {
+  position: absolute;
+  left: 283px;
+  top: 492px;
+  width: 270px;
+  height: 100px;
+}
+
+.red-button {
+  position: absolute;
+  left: 548px;
+  top: 500px;
+  width: 220px;
+  height: 78px;
+}
